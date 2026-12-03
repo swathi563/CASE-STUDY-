@@ -4,7 +4,7 @@ This README presents five worked problems on encryption time, CPU utilization, n
 ## Problem 1 — Encryption Time Calculation
 A company uses AES-256 to encrypt data before uploading it to the cloud. It takes 0.05 seconds to encrypt 1 MB. How long will it take to encrypt 2 TB?
 
-# Solution:
+## Solution:
 
 Using decimal units, 1 TB = 1,000,000 MB.
 
@@ -19,7 +19,7 @@ If your course uses 1,024 at each conversion step, the encryption time is 2 × 1
 ## Problem 2 — CPU Utilization Efficiency
 A VM is allocated 8 vCPUs and uses 5.5 vCPUs on average. What is its CPU utilization efficiency?
 
-# Solution:
+## Solution:
 CPU utilization = (Average vCPUs used ÷ Allocated vCPUs) × 100
                 = (5.5 ÷ 8) × 100
                 = 68.75%
@@ -28,7 +28,7 @@ Answer — The VM uses 68.75% of its allocated CPU capacity on average.
 ## Problem 3 — Network Throughput Efficiency
 A cloud server has a maximum bandwidth of 1 Gbps and uses 600 Mbps during peak hours. What is its network throughput efficiency?
 
- # Solution:
+ ## Solution:
 Convert the maximum bandwidth to the same unit as the actual throughput. 1 Gbps = 1,000 Mbps.
 
 Network throughput efficiency = (Actual throughput ÷ Maximum bandwidth) × 100
@@ -39,7 +39,7 @@ Answer — The server uses 60% of its maximum bandwidth during peak hours.
 ## Problem 4 — Energy Efficiency
 Two cloud setups process the same workload. Setup A uses 500 W for 2 hours, and Setup B uses 300 W for 3.5 hours. Which setup is more energy-efficient?
 
-# Solution:
+## Solution:
 Energy consumed (Wh) = Power (W) × Time (h)
 
 Setup	Power	Time	Energy consumed
@@ -50,7 +50,7 @@ Answer — Setup A is more energy-efficient because it uses 50 Wh less to comple
 ## Problem 5 — Maximum VM Capacity at 75% CPU Utilization
 A physical server has 16 CPU cores. Each VM uses 2 cores, and the target CPU utilization is 75%. How many VMs can the server host at this target?
 
- # Solution:
+ ## Solution:
 CPU cores available at the target = 16 × 0.75 = 12 cores
 Maximum number of VMs = Available cores ÷ Cores per VM
                       = 12 ÷ 2
