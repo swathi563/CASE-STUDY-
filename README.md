@@ -1,10 +1,10 @@
 ## Cloud Computing Calculations
 This README presents five worked problems on encryption time, CPU utilization, network throughput, energy efficiency, and virtual machine (VM) capacity.
 
-# Problem 1 — Encryption Time Calculation
+## Problem 1 — Encryption Time Calculation
 A company uses AES-256 to encrypt data before uploading it to the cloud. It takes 0.05 seconds to encrypt 1 MB. How long will it take to encrypt 2 TB?
 
-## Solution:
+# Solution:
 
 Using decimal units, 1 TB = 1,000,000 MB.
 
